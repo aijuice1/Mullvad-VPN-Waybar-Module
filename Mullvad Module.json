@@ -10,7 +10,7 @@
     "format-icons": {
       "connected": "🔒",
       "connecting": "⏳",
-      "disconnected": "🔒",
+      "disconnected": "🔓",
     },
     "tooltip": true,
   },

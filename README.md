@@ -13,7 +13,7 @@ mullvad-vpn-cli
 
 ## Getting Started
 What you will need. Files available above.
-1) Mullvad.sh script
+1) mullvad.sh script
 2) Mullvad Module.json
 3) Mullvad Config Module.css
 4) Mullvad Config Module Location.conf
@@ -47,7 +47,7 @@ Feel free to add your own custom icons.
     "format-icons": {
       "connected": "🔒",
       "connecting": "⏳",
-      "disconnected": "🔒",
+      "disconnected": "🔓",
     },
     "tooltip": true,
   },
@@ -67,9 +67,12 @@ Place only the "custom/mullvad" amongst where you want it in your waybar order
         "clock"
     ]
 ```
-4)  Add the Mullvad Config Module.css wherever your waybar style.css (typically) file is. Typically in the same foler as your waybar.conf and waybar.json file in ~./config/waybar
-Feel free to change the colors under define color after the hashtag for the specific color you would like
-You can also change the width, margins, fontsize, etc to fit your waybar aesthetic 
+4) To apply the status colors, copy `Mullvad Config Module.css` next to your active Waybar stylesheet (usually `~/.config/waybar/style.css`). Add this line at the top of the stylesheet:
+```css
+@import url("Mullvad Config Module.css");
+```
+
+You can also paste the rules below directly into your stylesheet. The lock icons distinguish connected and disconnected states even without the colors.
 ```css
 @define-color error #F96184;
 @define-color warning #F6B016;
